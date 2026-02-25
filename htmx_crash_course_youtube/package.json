@@ -1,0 +1,19 @@
+{
+  "name": "htmx_crash_course_youtube",
+  "version": "1.0.0",
+  "description": "The code in this repo was written by following along with the HTMX course on youtube by the Traversy Media channel, [link](https://www.youtube.com/watch?v=0UvA7zvwsmg).",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}

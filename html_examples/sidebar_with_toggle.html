@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simple Sidebar Website</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=chevron_right" />
+  <style>
+    body {
+      margin: 0;
+      font-family: sans-serif;
+      display: flex;
+    }
+    .sidebar {
+      width: 200px;
+      background: #f0f0f0;
+      height: 100vh;
+      padding-top: 1rem;
+      padding-left: 1rem;
+      box-sizing: border-box;
+    }
+    .content {
+      flex: 1;
+      padding: 1rem;
+    }
+      .toggle-btn {
+        float:right;
+      top: 10px;
+      left: 10px;
+      background: #f0f0f0;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.5s ease;
+    }
+    .sidebar.hidden {
+      transform: translateX(-160px);
+    }
+    .sidebar {
+      transition: transform 0.5s ease;
+    }
+  </style>
+</head>
+<body>
+    <div class="sidebar">
+    Menu <button class="toggle-btn" onclick="toggleSidebar()"><span class="material-symbols-outlined">chevron_right</span></button>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </div>
+  <div class="content">
+    <h1>Welcome</h1>
+    <p>This is the simplest possible website with a sidebar.</p>
+  </div>
+    <script>
+        function toggleSidebar() {
+            const sidebar = document.querySelector('.sidebar');
+            const btn = document.querySelector('.toggle-btn');
+            const hidden = sidebar.classList.toggle('hidden');
+            btn.style.transform = hidden ? 'rotate(180deg)' : 'rotate(0deg)';
+        }
+    </script>
+</body>
+</html>
